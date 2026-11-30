@@ -7,44 +7,6 @@ subtitle:
 
 :::{grid-item} 
 :columns: 4
-```{image} images/students/olcay_isin.jpg
-:alt: 
-:width: 200px
-:align: left
-```
-:::
-
-:::{grid-item}
-:columns: 8
-**E. Olcay Işın** \
-*PhD candidate*, \
-Research: GIS-based site assessment for district heating systems
-:::
-::::
-
-::::{grid} 12
-
-:::{grid-item}
-:columns: 4
-```{image} images/students/mert_biter.jpg
-:alt: 
-:width: 100%
-:align: left
-```
-:::
-
-:::{grid-item}
-:columns: 8
-**Mert Biter** \
-*PhD candidate* \
-Research: Local climate planning, Climate change adaptation
-:::
-::::
-
-::::{grid} 12
-
-:::{grid-item} 
-:columns: 4
 ```{image} images/students/benginur_bastabak.jpg
 :alt: 
 :width: 200px

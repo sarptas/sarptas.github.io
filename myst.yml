@@ -19,9 +19,18 @@ project:
         - file: pro_2025_prewa.md
         - file: pro_2025_mainstream.md
     - file: publications.md
-    - file: teaching.md
+    - title: Teaching
       children: # 'file: teaching.md' ile aynı hizada değil, içeride olmalı
         - file: courses.md
+          children:
+            - file: course_563.md
+              hidden: true
+            - file: course_714.md
+              hidden: true
+            - file: course_501.md
+              hidden: true
+            - file: course_590.md
+              hidden: true
         - file: students.md
         - file: alumni.md
     - file: talks.md
