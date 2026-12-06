@@ -8,7 +8,7 @@ subtitle:
 
 :::{grid-item}
 :columns: 4
-```{image} images/hasan-sarptas.jpg
+```{image} images/hasan-sarptas-2007.jpg
 :alt: Profil fotoğrafım
 :width: 100%
 :align: left
