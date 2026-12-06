@@ -19,7 +19,7 @@ subtitle:
 :::{grid-item}
 :columns: 8
 
-**Associate Professor | Environmental Eng.**
+**Associate Professor | Environmental Eng. | İzmir**
 
 [Solar Energy Institute](https://eusolar.ege.edu.tr),[Ege University](https://www.ege.edu.tr) \
 🌐 [119/1, 2, Bornova](https://www.openstreetmap.org/way/750312709), İzmir, Türkiye
